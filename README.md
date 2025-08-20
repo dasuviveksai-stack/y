@@ -3,7 +3,11 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-_Nothing synced yet._
+**1 solved**: 1 easy, 0 medium, 0 hard
+
+| # | Problem | Difficulty | Solutions | Topics | Last solved |
+|---|---|---|---|---|---|
+| 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [java](solutions/0136-single-number/java.java "1 ms (beats 99.9%), 46.1 MB (beats 92.5%)") | Array, Bit Manipulation | 2025-08-20 |
 <!-- leetcode:end -->
 
 ## How it works

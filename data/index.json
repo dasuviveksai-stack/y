@@ -1,0 +1,24 @@
+{
+  "last_submission_id": 1742209654,
+  "problems": {
+    "single-number": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0136-single-number/java.java",
+          "submission_id": 1742209654,
+          "timestamp": 1755703998,
+          "date": "2025-08-20",
+          "runtime": "1 ms (beats 99.9%)",
+          "memory": "46.1 MB (beats 92.5%)"
+        }
+      },
+      "number": "136",
+      "title": "Single Number",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Bit Manipulation"
+      ]
+    }
+  }
+}
