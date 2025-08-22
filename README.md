@@ -7,7 +7,7 @@ My accepted LeetCode solutions, synced automatically.
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
-| 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [java](solutions/0136-single-number/java.java "1 ms (beats 99.9%), 46.1 MB (beats 92.5%)") | Array, Bit Manipulation | 2025-08-20 |
+| 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [java](solutions/0136-single-number/java.java "1 ms (beats 99.9%), 46 MB (beats 96.0%)") | Array, Bit Manipulation | 2025-08-22 |
 <!-- leetcode:end -->
 
 ## How it works
