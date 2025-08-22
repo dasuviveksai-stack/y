@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1744476743,
+  "last_submission_id": 1744595186,
   "problems": {
     "single-number": {
       "solutions": {
@@ -17,6 +17,25 @@
       "difficulty": "Easy",
       "tags": [
         "Array",
+        "Bit Manipulation"
+      ]
+    },
+    "counting-bits": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0338-counting-bits/java.java",
+          "submission_id": 1744595186,
+          "timestamp": 1755882678,
+          "date": "2025-08-22",
+          "runtime": "6 ms (beats 14.9%)",
+          "memory": "46.7 MB (beats 100.0%)"
+        }
+      },
+      "number": "338",
+      "title": "Counting Bits",
+      "difficulty": "Easy",
+      "tags": [
+        "Dynamic Programming",
         "Bit Manipulation"
       ]
     }

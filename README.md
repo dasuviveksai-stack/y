@@ -3,11 +3,12 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**1 solved**: 1 easy, 0 medium, 0 hard
+**2 solved**: 2 easy, 0 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [java](solutions/0136-single-number/java.java "1 ms (beats 99.9%), 46 MB (beats 96.0%)") | Array, Bit Manipulation | 2025-08-22 |
+| 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | [java](solutions/0338-counting-bits/java.java "6 ms (beats 14.9%), 46.7 MB (beats 100.0%)") | Dynamic Programming, Bit Manipulation | 2025-08-22 |
 <!-- leetcode:end -->
 
 ## How it works
