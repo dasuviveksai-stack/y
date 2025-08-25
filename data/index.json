@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1747398924,
+  "last_submission_id": 1747510388,
   "problems": {
     "single-number": {
       "solutions": {
@@ -56,6 +56,25 @@
       "tags": [
         "Array",
         "Hash Table"
+      ]
+    },
+    "number-of-1-bits": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0191-number-of-1-bits/java.java",
+          "submission_id": 1747510388,
+          "timestamp": 1756111232,
+          "date": "2025-08-25",
+          "runtime": "0 ms (beats 100.0%)",
+          "memory": "41.2 MB (beats 99.6%)"
+        }
+      },
+      "number": "191",
+      "title": "Number of 1 Bits",
+      "difficulty": "Easy",
+      "tags": [
+        "Divide and Conquer",
+        "Bit Manipulation"
       ]
     }
   }

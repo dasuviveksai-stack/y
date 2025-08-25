@@ -3,12 +3,13 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**3 solved**: 3 easy, 0 medium, 0 hard
+**4 solved**: 4 easy, 0 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [java](solutions/0001-two-sum/java.java "44 ms (beats 32.1%), 44.9 MB (beats 100.0%)") | Array, Hash Table | 2025-08-25 |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [java](solutions/0136-single-number/java.java "1 ms (beats 99.9%), 46 MB (beats 96.0%)") | Array, Bit Manipulation | 2025-08-22 |
+| 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | [java](solutions/0191-number-of-1-bits/java.java "0 ms (beats 100.0%), 41.2 MB (beats 99.6%)") | Divide and Conquer, Bit Manipulation | 2025-08-25 |
 | 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | [java](solutions/0338-counting-bits/java.java "6 ms (beats 14.9%), 46.7 MB (beats 100.0%)") | Dynamic Programming, Bit Manipulation | 2025-08-22 |
 <!-- leetcode:end -->
 
