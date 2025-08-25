@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1744595186,
+  "last_submission_id": 1747398924,
   "problems": {
     "single-number": {
       "solutions": {
@@ -37,6 +37,25 @@
       "tags": [
         "Dynamic Programming",
         "Bit Manipulation"
+      ]
+    },
+    "two-sum": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0001-two-sum/java.java",
+          "submission_id": 1747398924,
+          "timestamp": 1756103149,
+          "date": "2025-08-25",
+          "runtime": "44 ms (beats 32.1%)",
+          "memory": "44.9 MB (beats 100.0%)"
+        }
+      },
+      "number": "1",
+      "title": "Two Sum",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table"
       ]
     }
   }
