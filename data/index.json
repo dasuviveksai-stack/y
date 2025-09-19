@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1775764463,
+  "last_submission_id": 1775887891,
   "problems": {
     "single-number": {
       "solutions": {
@@ -154,6 +154,26 @@
       "tags": [
         "Array",
         "Binary Search"
+      ]
+    },
+    "longest-palindrome": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0409-longest-palindrome/java.java",
+          "submission_id": 1775887891,
+          "timestamp": 1758272716,
+          "date": "2025-09-19",
+          "runtime": "6 ms (beats 50.3%)",
+          "memory": "41.7 MB (beats 99.7%)"
+        }
+      },
+      "number": "409",
+      "title": "Longest Palindrome",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Greedy"
       ]
     }
   }
