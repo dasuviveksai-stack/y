@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1775749309,
+  "last_submission_id": 1775764463,
   "problems": {
     "single-number": {
       "solutions": {
@@ -131,6 +131,25 @@
       },
       "number": "35",
       "title": "Search Insert Position",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Binary Search"
+      ]
+    },
+    "binary-search": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0704-binary-search/java.java",
+          "submission_id": 1775764463,
+          "timestamp": 1758263070,
+          "date": "2025-09-19",
+          "runtime": "1 ms (beats 1.3%)",
+          "memory": "45.9 MB (beats 99.9%)"
+        }
+      },
+      "number": "704",
+      "title": "Binary Search",
       "difficulty": "Easy",
       "tags": [
         "Array",
