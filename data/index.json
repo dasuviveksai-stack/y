@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1775712726,
+  "last_submission_id": 1775741012,
   "problems": {
     "single-number": {
       "solutions": {
@@ -98,6 +98,24 @@
         "Binary Search",
         "Bit Manipulation",
         "Sorting"
+      ]
+    },
+    "palindrome-number": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0009-palindrome-number/java.java",
+          "submission_id": 1775741012,
+          "timestamp": 1758261637,
+          "date": "2025-09-19",
+          "runtime": "27 ms (beats 5.3%)",
+          "memory": "44.1 MB (beats 100.0%)"
+        }
+      },
+      "number": "9",
+      "title": "Palindrome Number",
+      "difficulty": "Easy",
+      "tags": [
+        "Math"
       ]
     }
   }
