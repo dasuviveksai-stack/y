@@ -3,12 +3,13 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**6 solved**: 6 easy, 0 medium, 0 hard
+**7 solved**: 7 easy, 0 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [java](solutions/0001-two-sum/java.java "44 ms (beats 32.1%), 44.9 MB (beats 100.0%)") | Array, Hash Table | 2025-08-25 |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [java](solutions/0009-palindrome-number/java.java "27 ms (beats 5.3%), 44.1 MB (beats 100.0%)") | Math | 2025-09-19 |
+| 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [java](solutions/0035-search-insert-position/java.java "0 ms (beats 100.0%), 43 MB (beats 100.0%)") | Array, Binary Search | 2025-09-19 |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [java](solutions/0136-single-number/java.java "1 ms (beats 99.9%), 46 MB (beats 96.0%)") | Array, Bit Manipulation | 2025-08-22 |
 | 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | [java](solutions/0191-number-of-1-bits/java.java "0 ms (beats 100.0%), 41.2 MB (beats 99.6%)") | Divide and Conquer, Bit Manipulation | 2025-08-25 |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | [java](solutions/0268-missing-number/java.java "0 ms (beats 100.0%), 45.6 MB (beats 100.0%)") | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting | 2025-09-19 |
