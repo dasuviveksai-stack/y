@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1747510388,
+  "last_submission_id": 1775712726,
   "problems": {
     "single-number": {
       "solutions": {
@@ -75,6 +75,29 @@
       "tags": [
         "Divide and Conquer",
         "Bit Manipulation"
+      ]
+    },
+    "missing-number": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0268-missing-number/java.java",
+          "submission_id": 1775712726,
+          "timestamp": 1758259840,
+          "date": "2025-09-19",
+          "runtime": "0 ms (beats 100.0%)",
+          "memory": "45.6 MB (beats 100.0%)"
+        }
+      },
+      "number": "268",
+      "title": "Missing Number",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Binary Search",
+        "Bit Manipulation",
+        "Sorting"
       ]
     }
   }
