@@ -1,15 +1,15 @@
 {
-  "last_submission_id": 1876653868,
+  "last_submission_id": 1876654231,
   "problems": {
     "single-number": {
       "solutions": {
         "java": {
           "path": "solutions/0136-single-number/java.java",
-          "submission_id": 1744476743,
-          "timestamp": 1755876277,
-          "date": "2025-08-22",
+          "submission_id": 1876654231,
+          "timestamp": 1767716312,
+          "date": "2026-01-06",
           "runtime": "1 ms (beats 99.9%)",
-          "memory": "46 MB (beats 96.0%)"
+          "memory": "47 MB (beats 10.8%)"
         }
       },
       "number": "136",
