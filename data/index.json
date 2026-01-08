@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1876654231,
+  "last_submission_id": 1878983153,
   "problems": {
     "single-number": {
       "solutions": {
@@ -193,6 +193,25 @@
       "tags": [
         "Array",
         "Math"
+      ]
+    },
+    "remove-duplicates-from-sorted-array": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0026-remove-duplicates-from-sorted-array/java.java",
+          "submission_id": 1878983153,
+          "timestamp": 1767892632,
+          "date": "2026-01-08",
+          "runtime": "1 ms (beats 94.5%)",
+          "memory": "47 MB (beats 8.1%)"
+        }
+      },
+      "number": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Two Pointers"
       ]
     }
   }

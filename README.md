@@ -3,12 +3,13 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**10 solved**: 10 easy, 0 medium, 0 hard
+**11 solved**: 11 easy, 0 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [java](solutions/0001-two-sum/java.java "44 ms (beats 32.1%), 44.9 MB (beats 100.0%)") | Array, Hash Table | 2025-08-25 |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [java](solutions/0009-palindrome-number/java.java "27 ms (beats 5.3%), 44.1 MB (beats 100.0%)") | Math | 2025-09-19 |
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | [java](solutions/0026-remove-duplicates-from-sorted-array/java.java "1 ms (beats 94.5%), 47 MB (beats 8.1%)") | Array, Two Pointers | 2026-01-08 |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [java](solutions/0035-search-insert-position/java.java "0 ms (beats 100.0%), 43 MB (beats 100.0%)") | Array, Binary Search | 2025-09-19 |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | [java](solutions/0066-plus-one/java.java "0 ms (beats 100.0%), 42.5 MB (beats 97.4%)") | Array, Math | 2025-09-20 |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [java](solutions/0136-single-number/java.java "1 ms (beats 99.9%), 47 MB (beats 10.8%)") | Array, Bit Manipulation | 2026-01-06 |
