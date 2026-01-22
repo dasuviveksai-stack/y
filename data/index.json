@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1893414432,
+  "last_submission_id": 1893462787,
   "problems": {
     "single-number": {
       "solutions": {
@@ -252,6 +252,29 @@
         "Hash Table",
         "Math",
         "String"
+      ]
+    },
+    "find-the-index-of-the-first-occurrence-in-a-string": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0028-find-the-index-of-the-first-occurrence-in-a-string/java.java",
+          "submission_id": 1893462787,
+          "timestamp": 1769098716,
+          "date": "2026-01-22",
+          "runtime": "4 ms (beats 6.7%)",
+          "memory": "43.3 MB (beats 7.2%)"
+        }
+      },
+      "number": "28",
+      "title": "Find the Index of the First Occurrence in a String",
+      "difficulty": "Easy",
+      "tags": [
+        "Two Pointers",
+        "String",
+        "String Matching",
+        "Z Algorithm",
+        "Knuth–Morris–Pratt Algorithm",
+        "Boyer–Moore String-Search Algorithm"
       ]
     }
   }
