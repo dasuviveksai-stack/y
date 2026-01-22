@@ -3,12 +3,13 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**12 solved**: 12 easy, 0 medium, 0 hard
+**13 solved**: 13 easy, 0 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [java](solutions/0001-two-sum/java.java "44 ms (beats 32.1%), 44.9 MB (beats 100.0%)") | Array, Hash Table | 2025-08-25 |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [java](solutions/0009-palindrome-number/java.java "27 ms (beats 5.3%), 44.1 MB (beats 100.0%)") | Math | 2025-09-19 |
+| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | [java](solutions/0013-roman-to-integer/java.java "62 ms (beats 5.3%), 47.2 MB (beats 5.0%)") | Hash Table, Math, String | 2026-01-22 |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | [java](solutions/0014-longest-common-prefix/java.java "4 ms (beats 13.1%), 43.6 MB (beats 7.1%)") | Array, String, Trie | 2026-01-22 |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | [java](solutions/0026-remove-duplicates-from-sorted-array/java.java "1 ms (beats 94.5%), 47 MB (beats 8.1%)") | Array, Two Pointers | 2026-01-08 |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [java](solutions/0035-search-insert-position/java.java "0 ms (beats 100.0%), 43 MB (beats 100.0%)") | Array, Binary Search | 2025-09-19 |

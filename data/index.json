@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1893346673,
+  "last_submission_id": 1893414432,
   "problems": {
     "single-number": {
       "solutions": {
@@ -232,6 +232,26 @@
         "Array",
         "String",
         "Trie"
+      ]
+    },
+    "roman-to-integer": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0013-roman-to-integer/java.java",
+          "submission_id": 1893414432,
+          "timestamp": 1769096099,
+          "date": "2026-01-22",
+          "runtime": "62 ms (beats 5.3%)",
+          "memory": "47.2 MB (beats 5.0%)"
+        }
+      },
+      "number": "13",
+      "title": "Roman to Integer",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "Math",
+        "String"
       ]
     }
   }
