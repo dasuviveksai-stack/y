@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1878983153,
+  "last_submission_id": 1893346673,
   "problems": {
     "single-number": {
       "solutions": {
@@ -212,6 +212,26 @@
       "tags": [
         "Array",
         "Two Pointers"
+      ]
+    },
+    "longest-common-prefix": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0014-longest-common-prefix/java.java",
+          "submission_id": 1893346673,
+          "timestamp": 1769092123,
+          "date": "2026-01-22",
+          "runtime": "4 ms (beats 13.1%)",
+          "memory": "43.6 MB (beats 7.1%)"
+        }
+      },
+      "number": "14",
+      "title": "Longest Common Prefix",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "String",
+        "Trie"
       ]
     }
   }
