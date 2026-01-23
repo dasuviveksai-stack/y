@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1894335210,
+  "last_submission_id": 1894370288,
   "problems": {
     "single-number": {
       "solutions": {
@@ -294,6 +294,25 @@
       "tags": [
         "Two Pointers",
         "String"
+      ]
+    },
+    "remove-element": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0027-remove-element/java.java",
+          "submission_id": 1894370288,
+          "timestamp": 1769176218,
+          "date": "2026-01-23",
+          "runtime": "0 ms (beats 100.0%)",
+          "memory": "43.6 MB (beats 8.0%)"
+        }
+      },
+      "number": "27",
+      "title": "Remove Element",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Two Pointers"
       ]
     }
   }
