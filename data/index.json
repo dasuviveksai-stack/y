@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1893462787,
+  "last_submission_id": 1894335210,
   "problems": {
     "single-number": {
       "solutions": {
@@ -275,6 +275,25 @@
         "Z Algorithm",
         "Knuth–Morris–Pratt Algorithm",
         "Boyer–Moore String-Search Algorithm"
+      ]
+    },
+    "valid-palindrome": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0125-valid-palindrome/java.java",
+          "submission_id": 1894335210,
+          "timestamp": 1769173760,
+          "date": "2026-01-23",
+          "runtime": "136 ms (beats 5.2%)",
+          "memory": "53.4 MB (beats 5.4%)"
+        }
+      },
+      "number": "125",
+      "title": "Valid Palindrome",
+      "difficulty": "Easy",
+      "tags": [
+        "Two Pointers",
+        "String"
       ]
     }
   }
