@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1894370288,
+  "last_submission_id": 1897773738,
   "problems": {
     "single-number": {
       "solutions": {
@@ -313,6 +313,24 @@
       "tags": [
         "Array",
         "Two Pointers"
+      ]
+    },
+    "minimum-prefix-removal-to-make-array-strictly-increasing": {
+      "solutions": {
+        "java": {
+          "path": "solutions/3818-minimum-prefix-removal-to-make-array-strictly-increasing/java.java",
+          "submission_id": 1897773738,
+          "timestamp": 1769442313,
+          "date": "2026-01-26",
+          "runtime": "1 ms (beats 99.1%)",
+          "memory": "120.1 MB (beats 30.8%)"
+        }
+      },
+      "number": "3818",
+      "title": "Minimum Prefix Removal to Make Array Strictly Increasing",
+      "difficulty": "Medium",
+      "tags": [
+        "Array"
       ]
     }
   }

@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**16 solved**: 16 easy, 0 medium, 0 hard
+**17 solved**: 16 easy, 1 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -23,6 +23,7 @@ My accepted LeetCode solutions, synced automatically.
 | 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | [java](solutions/0338-counting-bits/java.java "6 ms (beats 14.9%), 48.8 MB (beats 10.4%)") | Dynamic Programming, Bit Manipulation | 2026-01-06 |
 | 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | Easy | [java](solutions/0409-longest-palindrome/java.java "6 ms (beats 50.3%), 41.7 MB (beats 99.7%)") | Hash Table, String, Greedy | 2025-09-19 |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [java](solutions/0704-binary-search/java.java "1 ms (beats 1.3%), 45.9 MB (beats 99.9%)") | Array, Binary Search | 2025-09-19 |
+| 3818 | [Minimum Prefix Removal to Make Array Strictly Increasing](https://leetcode.com/problems/minimum-prefix-removal-to-make-array-strictly-increasing/) | Medium | [java](solutions/3818-minimum-prefix-removal-to-make-array-strictly-increasing/java.java "1 ms (beats 99.1%), 120.1 MB (beats 30.8%)") | Array | 2026-01-26 |
 <!-- leetcode:end -->
 
 ## How it works
