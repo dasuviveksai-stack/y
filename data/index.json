@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1897773738,
+  "last_submission_id": 1898730356,
   "problems": {
     "single-number": {
       "solutions": {
@@ -331,6 +331,26 @@
       "difficulty": "Medium",
       "tags": [
         "Array"
+      ]
+    },
+    "contains-duplicate": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0217-contains-duplicate/java.java",
+          "submission_id": 1898730356,
+          "timestamp": 1769526908,
+          "date": "2026-01-27",
+          "runtime": "25 ms (beats 20.7%)",
+          "memory": "76.7 MB (beats 99.9%)"
+        }
+      },
+      "number": "217",
+      "title": "Contains Duplicate",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Sorting"
       ]
     }
   }

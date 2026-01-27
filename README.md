@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**17 solved**: 16 easy, 1 medium, 0 hard
+**18 solved**: 17 easy, 1 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -19,6 +19,7 @@ My accepted LeetCode solutions, synced automatically.
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | [java](solutions/0125-valid-palindrome/java.java "136 ms (beats 5.2%), 53.4 MB (beats 5.4%)") | Two Pointers, String | 2026-01-23 |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [java](solutions/0136-single-number/java.java "1 ms (beats 99.9%), 47 MB (beats 10.8%)") | Array, Bit Manipulation | 2026-01-06 |
 | 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | [java](solutions/0191-number-of-1-bits/java.java "0 ms (beats 100.0%), 41.2 MB (beats 99.6%)") | Divide and Conquer, Bit Manipulation | 2025-08-25 |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [java](solutions/0217-contains-duplicate/java.java "25 ms (beats 20.7%), 76.7 MB (beats 99.9%)") | Array, Hash Table, Sorting | 2026-01-27 |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | [java](solutions/0268-missing-number/java.java "0 ms (beats 100.0%), 45.6 MB (beats 100.0%)") | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting | 2025-09-19 |
 | 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | [java](solutions/0338-counting-bits/java.java "6 ms (beats 14.9%), 48.8 MB (beats 10.4%)") | Dynamic Programming, Bit Manipulation | 2026-01-06 |
 | 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | Easy | [java](solutions/0409-longest-palindrome/java.java "6 ms (beats 50.3%), 41.7 MB (beats 99.7%)") | Hash Table, String, Greedy | 2025-09-19 |
