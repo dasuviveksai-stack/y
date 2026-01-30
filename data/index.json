@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1898730356,
+  "last_submission_id": 1901825691,
   "problems": {
     "single-number": {
       "solutions": {
@@ -350,6 +350,26 @@
       "tags": [
         "Array",
         "Hash Table",
+        "Sorting"
+      ]
+    },
+    "3sum": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0015-3sum/java.java",
+          "submission_id": 1901825691,
+          "timestamp": 1769764297,
+          "date": "2026-01-30",
+          "runtime": "35 ms (beats 51.5%)",
+          "memory": "60.7 MB (beats 5.8%)"
+        }
+      },
+      "number": "15",
+      "title": "3Sum",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers",
         "Sorting"
       ]
     }

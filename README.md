@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**18 solved**: 17 easy, 1 medium, 0 hard
+**19 solved**: 17 easy, 2 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -11,6 +11,7 @@ My accepted LeetCode solutions, synced automatically.
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [java](solutions/0009-palindrome-number/java.java "27 ms (beats 5.3%), 44.1 MB (beats 100.0%)") | Math | 2025-09-19 |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | [java](solutions/0013-roman-to-integer/java.java "62 ms (beats 5.3%), 47.2 MB (beats 5.0%)") | Hash Table, Math, String | 2026-01-22 |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | [java](solutions/0014-longest-common-prefix/java.java "4 ms (beats 13.1%), 43.6 MB (beats 7.1%)") | Array, String, Trie | 2026-01-22 |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | [java](solutions/0015-3sum/java.java "35 ms (beats 51.5%), 60.7 MB (beats 5.8%)") | Array, Two Pointers, Sorting | 2026-01-30 |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | [java](solutions/0026-remove-duplicates-from-sorted-array/java.java "1 ms (beats 94.5%), 47 MB (beats 8.1%)") | Array, Two Pointers | 2026-01-08 |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | [java](solutions/0027-remove-element/java.java "0 ms (beats 100.0%), 43.6 MB (beats 8.0%)") | Array, Two Pointers | 2026-01-23 |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | [java](solutions/0028-find-the-index-of-the-first-occurrence-in-a-string/java.java "4 ms (beats 6.7%), 43.3 MB (beats 7.2%)") | Two Pointers, String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm, Boyer–Moore String-Search Algorithm | 2026-01-22 |
