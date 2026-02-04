@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**19 solved**: 17 easy, 2 medium, 0 hard
+**20 solved**: 18 easy, 2 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -16,6 +16,7 @@ My accepted LeetCode solutions, synced automatically.
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | [java](solutions/0027-remove-element/java.java "0 ms (beats 100.0%), 43.6 MB (beats 8.0%)") | Array, Two Pointers | 2026-01-23 |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | [java](solutions/0028-find-the-index-of-the-first-occurrence-in-a-string/java.java "4 ms (beats 6.7%), 43.3 MB (beats 7.2%)") | Two Pointers, String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm, Boyer–Moore String-Search Algorithm | 2026-01-22 |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [java](solutions/0035-search-insert-position/java.java "0 ms (beats 100.0%), 43 MB (beats 100.0%)") | Array, Binary Search | 2025-09-19 |
+| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | [java](solutions/0058-length-of-last-word/java.java "1 ms (beats 26.7%), 43.3 MB (beats 5.5%)") | String | 2026-02-04 |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | [java](solutions/0066-plus-one/java.java "0 ms (beats 100.0%), 42.5 MB (beats 97.4%)") | Array, Math | 2025-09-20 |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | [java](solutions/0125-valid-palindrome/java.java "136 ms (beats 5.2%), 53.4 MB (beats 5.4%)") | Two Pointers, String | 2026-01-23 |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [java](solutions/0136-single-number/java.java "1 ms (beats 99.9%), 47 MB (beats 10.8%)") | Array, Bit Manipulation | 2026-01-06 |

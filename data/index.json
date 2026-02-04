@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1901825691,
+  "last_submission_id": 1908258974,
   "problems": {
     "single-number": {
       "solutions": {
@@ -371,6 +371,24 @@
         "Array",
         "Two Pointers",
         "Sorting"
+      ]
+    },
+    "length-of-last-word": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0058-length-of-last-word/java.java",
+          "submission_id": 1908258974,
+          "timestamp": 1770226919,
+          "date": "2026-02-04",
+          "runtime": "1 ms (beats 26.7%)",
+          "memory": "43.3 MB (beats 5.5%)"
+        }
+      },
+      "number": "58",
+      "title": "Length of Last Word",
+      "difficulty": "Easy",
+      "tags": [
+        "String"
       ]
     }
   }
