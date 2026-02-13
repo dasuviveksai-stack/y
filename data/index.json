@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1908258974,
+  "last_submission_id": 1917660479,
   "problems": {
     "single-number": {
       "solutions": {
@@ -389,6 +389,25 @@
       "difficulty": "Easy",
       "tags": [
         "String"
+      ]
+    },
+    "maximum-average-subarray-i": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0643-maximum-average-subarray-i/java.java",
+          "submission_id": 1917660479,
+          "timestamp": 1770961258,
+          "date": "2026-02-13",
+          "runtime": "6 ms (beats 14.6%)",
+          "memory": "69.8 MB (beats 8.2%)"
+        }
+      },
+      "number": "643",
+      "title": "Maximum Average Subarray I",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Sliding Window"
       ]
     }
   }
