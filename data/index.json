@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1917720969,
+  "last_submission_id": 1917852181,
   "problems": {
     "single-number": {
       "solutions": {
@@ -449,6 +449,26 @@
         "Binary Search",
         "Sliding Window",
         "Prefix Sum"
+      ]
+    },
+    "longest-repeating-character-replacement": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0424-longest-repeating-character-replacement/java.java",
+          "submission_id": 1917852181,
+          "timestamp": 1770975040,
+          "date": "2026-02-13",
+          "runtime": "26 ms (beats 27.1%)",
+          "memory": "47.5 MB (beats 5.8%)"
+        }
+      },
+      "number": "424",
+      "title": "Longest Repeating Character Replacement",
+      "difficulty": "Medium",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
       ]
     }
   }
