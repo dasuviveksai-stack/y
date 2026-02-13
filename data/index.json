@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1917660479,
+  "last_submission_id": 1917686946,
   "problems": {
     "single-number": {
       "solutions": {
@@ -407,6 +407,26 @@
       "difficulty": "Easy",
       "tags": [
         "Array",
+        "Sliding Window"
+      ]
+    },
+    "longest-substring-without-repeating-characters": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0003-longest-substring-without-repeating-characters/java.java",
+          "submission_id": 1917686946,
+          "timestamp": 1770962938,
+          "date": "2026-02-13",
+          "runtime": "6 ms (beats 97.9%)",
+          "memory": "46.4 MB (beats 99.9%)"
+        }
+      },
+      "number": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "difficulty": "Medium",
+      "tags": [
+        "Hash Table",
+        "String",
         "Sliding Window"
       ]
     }

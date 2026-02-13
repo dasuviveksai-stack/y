@@ -3,11 +3,12 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**21 solved**: 19 easy, 2 medium, 0 hard
+**22 solved**: 19 easy, 3 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [java](solutions/0001-two-sum/java.java "44 ms (beats 32.1%), 44.9 MB (beats 100.0%)") | Array, Hash Table | 2025-08-25 |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [java](solutions/0003-longest-substring-without-repeating-characters/java.java "6 ms (beats 97.9%), 46.4 MB (beats 99.9%)") | Hash Table, String, Sliding Window | 2026-02-13 |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [java](solutions/0009-palindrome-number/java.java "27 ms (beats 5.3%), 44.1 MB (beats 100.0%)") | Math | 2025-09-19 |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | [java](solutions/0013-roman-to-integer/java.java "62 ms (beats 5.3%), 47.2 MB (beats 5.0%)") | Hash Table, Math, String | 2026-01-22 |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | [java](solutions/0014-longest-common-prefix/java.java "4 ms (beats 13.1%), 43.6 MB (beats 7.1%)") | Array, String, Trie | 2026-01-22 |
