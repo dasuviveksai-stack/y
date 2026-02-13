@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1917686946,
+  "last_submission_id": 1917720969,
   "problems": {
     "single-number": {
       "solutions": {
@@ -428,6 +428,27 @@
         "Hash Table",
         "String",
         "Sliding Window"
+      ]
+    },
+    "minimum-size-subarray-sum": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0209-minimum-size-subarray-sum/java.java",
+          "submission_id": 1917720969,
+          "timestamp": 1770965051,
+          "date": "2026-02-13",
+          "runtime": "3 ms (beats 4.1%)",
+          "memory": "62.5 MB (beats 99.9%)"
+        }
+      },
+      "number": "209",
+      "title": "Minimum Size Subarray Sum",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
       ]
     }
   }
