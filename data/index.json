@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1917852181,
+  "last_submission_id": 1925052783,
   "problems": {
     "single-number": {
       "solutions": {
@@ -469,6 +469,26 @@
         "Hash Table",
         "String",
         "Sliding Window"
+      ]
+    },
+    "range-sum-query-immutable": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0303-range-sum-query-immutable/java.java",
+          "submission_id": 1925052783,
+          "timestamp": 1771566339,
+          "date": "2026-02-20",
+          "runtime": "8 ms (beats 83.4%)",
+          "memory": "47.6 MB (beats 31.3%)"
+        }
+      },
+      "number": "303",
+      "title": "Range Sum Query - Immutable",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Design",
+        "Prefix Sum"
       ]
     }
   }
