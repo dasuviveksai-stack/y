@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1925072305,
+  "last_submission_id": 1925118299,
   "problems": {
     "single-number": {
       "solutions": {
@@ -504,6 +504,25 @@
       },
       "number": "1480",
       "title": "Running Sum of 1d Array",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ]
+    },
+    "find-pivot-index": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0724-find-pivot-index/java.java",
+          "submission_id": 1925118299,
+          "timestamp": 1771570453,
+          "date": "2026-02-20",
+          "runtime": "1 ms (beats 99.6%)",
+          "memory": "47.6 MB (beats 8.2%)"
+        }
+      },
+      "number": "724",
+      "title": "Find Pivot Index",
       "difficulty": "Easy",
       "tags": [
         "Array",

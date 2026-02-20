@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**26 solved**: 21 easy, 5 medium, 0 hard
+**27 solved**: 22 easy, 5 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -31,6 +31,7 @@ My accepted LeetCode solutions, synced automatically.
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | [java](solutions/0424-longest-repeating-character-replacement/java.java "26 ms (beats 27.1%), 47.5 MB (beats 5.8%)") | Hash Table, String, Sliding Window | 2026-02-13 |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [java](solutions/0643-maximum-average-subarray-i/java.java "6 ms (beats 14.6%), 69.8 MB (beats 8.2%)") | Array, Sliding Window | 2026-02-13 |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [java](solutions/0704-binary-search/java.java "1 ms (beats 1.3%), 45.9 MB (beats 99.9%)") | Array, Binary Search | 2025-09-19 |
+| 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [java](solutions/0724-find-pivot-index/java.java "1 ms (beats 99.6%), 47.6 MB (beats 8.2%)") | Array, Prefix Sum | 2026-02-20 |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [java](solutions/1480-running-sum-of-1d-array/java.java "0 ms (beats 100.0%), 44.2 MB (beats 18.3%)") | Array, Prefix Sum | 2026-02-20 |
 | 3818 | [Minimum Prefix Removal to Make Array Strictly Increasing](https://leetcode.com/problems/minimum-prefix-removal-to-make-array-strictly-increasing/) | Medium | [java](solutions/3818-minimum-prefix-removal-to-make-array-strictly-increasing/java.java "1 ms (beats 99.1%), 120.1 MB (beats 30.8%)") | Array | 2026-01-26 |
 <!-- leetcode:end -->
