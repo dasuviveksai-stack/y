@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1925118299,
+  "last_submission_id": 1925198627,
   "problems": {
     "single-number": {
       "solutions": {
@@ -526,6 +526,26 @@
       "difficulty": "Easy",
       "tags": [
         "Array",
+        "Prefix Sum"
+      ]
+    },
+    "subarray-sum-equals-k": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0560-subarray-sum-equals-k/java.java",
+          "submission_id": 1925198627,
+          "timestamp": 1771577374,
+          "date": "2026-02-20",
+          "runtime": "1125 ms (beats 21.7%)",
+          "memory": "49.5 MB (beats 8.2%)"
+        }
+      },
+      "number": "560",
+      "title": "Subarray Sum Equals K",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
         "Prefix Sum"
       ]
     }

@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**27 solved**: 22 easy, 5 medium, 0 hard
+**28 solved**: 22 easy, 6 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -29,6 +29,7 @@ My accepted LeetCode solutions, synced automatically.
 | 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | [java](solutions/0338-counting-bits/java.java "6 ms (beats 14.9%), 48.8 MB (beats 10.4%)") | Dynamic Programming, Bit Manipulation | 2026-01-06 |
 | 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | Easy | [java](solutions/0409-longest-palindrome/java.java "6 ms (beats 50.3%), 41.7 MB (beats 99.7%)") | Hash Table, String, Greedy | 2025-09-19 |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | [java](solutions/0424-longest-repeating-character-replacement/java.java "26 ms (beats 27.1%), 47.5 MB (beats 5.8%)") | Hash Table, String, Sliding Window | 2026-02-13 |
+| 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | [java](solutions/0560-subarray-sum-equals-k/java.java "1125 ms (beats 21.7%), 49.5 MB (beats 8.2%)") | Array, Hash Table, Prefix Sum | 2026-02-20 |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [java](solutions/0643-maximum-average-subarray-i/java.java "6 ms (beats 14.6%), 69.8 MB (beats 8.2%)") | Array, Sliding Window | 2026-02-13 |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [java](solutions/0704-binary-search/java.java "1 ms (beats 1.3%), 45.9 MB (beats 99.9%)") | Array, Binary Search | 2025-09-19 |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [java](solutions/0724-find-pivot-index/java.java "1 ms (beats 99.6%), 47.6 MB (beats 8.2%)") | Array, Prefix Sum | 2026-02-20 |
