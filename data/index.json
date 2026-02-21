@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1925198627,
+  "last_submission_id": 1926146772,
   "problems": {
     "single-number": {
       "solutions": {
@@ -546,6 +546,27 @@
       "tags": [
         "Array",
         "Hash Table",
+        "Prefix Sum"
+      ]
+    },
+    "max-consecutive-ones-iii": {
+      "solutions": {
+        "java": {
+          "path": "solutions/1004-max-consecutive-ones-iii/java.java",
+          "submission_id": 1926146772,
+          "timestamp": 1771663738,
+          "date": "2026-02-21",
+          "runtime": "3 ms (beats 98.2%)",
+          "memory": "52 MB (beats 97.0%)"
+        }
+      },
+      "number": "1004",
+      "title": "Max Consecutive Ones III",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Sliding Window",
         "Prefix Sum"
       ]
     }
