@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1926146772,
+  "last_submission_id": 1926155566,
   "problems": {
     "single-number": {
       "solutions": {
@@ -562,6 +562,27 @@
       },
       "number": "1004",
       "title": "Max Consecutive Ones III",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
+      ]
+    },
+    "subarray-product-less-than-k": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0713-subarray-product-less-than-k/java.java",
+          "submission_id": 1926155566,
+          "timestamp": 1771664395,
+          "date": "2026-02-21",
+          "runtime": "4 ms (beats 18.6%)",
+          "memory": "51.4 MB (beats 7.4%)"
+        }
+      },
+      "number": "713",
+      "title": "Subarray Product Less Than K",
       "difficulty": "Medium",
       "tags": [
         "Array",

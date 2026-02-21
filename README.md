@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**29 solved**: 22 easy, 7 medium, 0 hard
+**30 solved**: 22 easy, 8 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -32,6 +32,7 @@ My accepted LeetCode solutions, synced automatically.
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | [java](solutions/0560-subarray-sum-equals-k/java.java "1125 ms (beats 21.7%), 49.5 MB (beats 8.2%)") | Array, Hash Table, Prefix Sum | 2026-02-20 |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [java](solutions/0643-maximum-average-subarray-i/java.java "6 ms (beats 14.6%), 69.8 MB (beats 8.2%)") | Array, Sliding Window | 2026-02-13 |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [java](solutions/0704-binary-search/java.java "1 ms (beats 1.3%), 45.9 MB (beats 99.9%)") | Array, Binary Search | 2025-09-19 |
+| 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Medium | [java](solutions/0713-subarray-product-less-than-k/java.java "4 ms (beats 18.6%), 51.4 MB (beats 7.4%)") | Array, Binary Search, Sliding Window, Prefix Sum | 2026-02-21 |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [java](solutions/0724-find-pivot-index/java.java "1 ms (beats 99.6%), 47.6 MB (beats 8.2%)") | Array, Prefix Sum | 2026-02-20 |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [java](solutions/1004-max-consecutive-ones-iii/java.java "3 ms (beats 98.2%), 52 MB (beats 97.0%)") | Array, Binary Search, Sliding Window, Prefix Sum | 2026-02-21 |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [java](solutions/1480-running-sum-of-1d-array/java.java "0 ms (beats 100.0%), 44.2 MB (beats 18.3%)") | Array, Prefix Sum | 2026-02-20 |
