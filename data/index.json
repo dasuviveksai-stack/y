@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1946756771,
+  "last_submission_id": 1946910933,
   "problems": {
     "single-number": {
       "solutions": {
@@ -608,6 +608,28 @@
       "tags": [
         "Array",
         "Hash Table"
+      ]
+    },
+    "intersection-of-two-arrays": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0349-intersection-of-two-arrays/java.java",
+          "submission_id": 1946910933,
+          "timestamp": 1773397082,
+          "date": "2026-03-13",
+          "runtime": "2 ms (beats 98.1%)",
+          "memory": "44.6 MB (beats 56.8%)"
+        }
+      },
+      "number": "349",
+      "title": "Intersection of Two Arrays",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting"
       ]
     }
   }
