@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1926155566,
+  "last_submission_id": 1946756771,
   "problems": {
     "single-number": {
       "solutions": {
@@ -589,6 +589,25 @@
         "Binary Search",
         "Sliding Window",
         "Prefix Sum"
+      ]
+    },
+    "find-all-numbers-disappeared-in-an-array": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0448-find-all-numbers-disappeared-in-an-array/java.java",
+          "submission_id": 1946756771,
+          "timestamp": 1773384618,
+          "date": "2026-03-13",
+          "runtime": "3 ms (beats 99.9%)",
+          "memory": "70.5 MB (beats 34.5%)"
+        }
+      },
+      "number": "448",
+      "title": "Find All Numbers Disappeared in an Array",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table"
       ]
     }
   }
