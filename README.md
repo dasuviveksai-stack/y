@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**34 solved**: 25 easy, 9 medium, 0 hard
+**35 solved**: 25 easy, 10 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -41,6 +41,7 @@ My accepted LeetCode solutions, synced automatically.
 | 3818 | [Minimum Prefix Removal to Make Array Strictly Increasing](https://leetcode.com/problems/minimum-prefix-removal-to-make-array-strictly-increasing/) | Medium | [java](solutions/3818-minimum-prefix-removal-to-make-array-strictly-increasing/java.java "1 ms (beats 99.1%), 120.1 MB (beats 30.8%)") | Array | 2026-01-26 |
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | [java](solutions/3894-traffic-signal-color/java.java "2 ms (beats 14.5%), 43.8 MB (beats 8.8%)") | Math, String, Simulation | 2026-04-11 |
 | 3895 | [Count Digit Appearances](https://leetcode.com/problems/count-digit-appearances/) | Medium | [java](solutions/3895-count-digit-appearances/java.java "4 ms (beats 99.8%), 47.1 MB (beats 9.7%)") | Array, Math | 2026-04-11 |
+| 3896 | [Minimum Operations to Transform Array into Alternating Prime](https://leetcode.com/problems/minimum-operations-to-transform-array-into-alternating-prime/) | Medium | [java](solutions/3896-minimum-operations-to-transform-array-into-alternating-prime/java.java "126 ms (beats 67.0%), 93.7 MB (beats 17.9%)") | Array, Math, Two Pointers, Binary Search, Sorting, Number Theory | 2026-04-11 |
 <!-- leetcode:end -->
 
 ## How it works

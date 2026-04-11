@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1975512471,
+  "last_submission_id": 1975534550,
   "problems": {
     "single-number": {
       "solutions": {
@@ -669,6 +669,29 @@
       "tags": [
         "Array",
         "Math"
+      ]
+    },
+    "minimum-operations-to-transform-array-into-alternating-prime": {
+      "solutions": {
+        "java": {
+          "path": "solutions/3896-minimum-operations-to-transform-array-into-alternating-prime/java.java",
+          "submission_id": 1975534550,
+          "timestamp": 1775922228,
+          "date": "2026-04-11",
+          "runtime": "126 ms (beats 67.0%)",
+          "memory": "93.7 MB (beats 17.9%)"
+        }
+      },
+      "number": "3896",
+      "title": "Minimum Operations to Transform Array into Alternating Prime",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Math",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting",
+        "Number Theory"
       ]
     }
   }
