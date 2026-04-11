@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**32 solved**: 24 easy, 8 medium, 0 hard
+**33 solved**: 25 easy, 8 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -39,6 +39,7 @@ My accepted LeetCode solutions, synced automatically.
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [java](solutions/1004-max-consecutive-ones-iii/java.java "3 ms (beats 98.2%), 52 MB (beats 97.0%)") | Array, Binary Search, Sliding Window, Prefix Sum | 2026-02-21 |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [java](solutions/1480-running-sum-of-1d-array/java.java "0 ms (beats 100.0%), 44.2 MB (beats 18.3%)") | Array, Prefix Sum | 2026-02-20 |
 | 3818 | [Minimum Prefix Removal to Make Array Strictly Increasing](https://leetcode.com/problems/minimum-prefix-removal-to-make-array-strictly-increasing/) | Medium | [java](solutions/3818-minimum-prefix-removal-to-make-array-strictly-increasing/java.java "1 ms (beats 99.1%), 120.1 MB (beats 30.8%)") | Array | 2026-01-26 |
+| 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | [java](solutions/3894-traffic-signal-color/java.java "2 ms (beats 14.5%), 43.8 MB (beats 8.8%)") | Math, String, Simulation | 2026-04-11 |
 <!-- leetcode:end -->
 
 ## How it works

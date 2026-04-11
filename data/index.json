@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1946910933,
+  "last_submission_id": 1975502068,
   "problems": {
     "single-number": {
       "solutions": {
@@ -630,6 +630,26 @@
         "Two Pointers",
         "Binary Search",
         "Sorting"
+      ]
+    },
+    "traffic-signal-color": {
+      "solutions": {
+        "java": {
+          "path": "solutions/3894-traffic-signal-color/java.java",
+          "submission_id": 1975502068,
+          "timestamp": 1775920985,
+          "date": "2026-04-11",
+          "runtime": "2 ms (beats 14.5%)",
+          "memory": "43.8 MB (beats 8.8%)"
+        }
+      },
+      "number": "3894",
+      "title": "Traffic Signal Color",
+      "difficulty": "Easy",
+      "tags": [
+        "Math",
+        "String",
+        "Simulation"
       ]
     }
   }
