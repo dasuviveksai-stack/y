@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 1975502068,
+  "last_submission_id": 1975512471,
   "problems": {
     "single-number": {
       "solutions": {
@@ -650,6 +650,25 @@
         "Math",
         "String",
         "Simulation"
+      ]
+    },
+    "count-digit-appearances": {
+      "solutions": {
+        "java": {
+          "path": "solutions/3895-count-digit-appearances/java.java",
+          "submission_id": 1975512471,
+          "timestamp": 1775921348,
+          "date": "2026-04-11",
+          "runtime": "4 ms (beats 99.8%)",
+          "memory": "47.1 MB (beats 9.7%)"
+        }
+      },
+      "number": "3895",
+      "title": "Count Digit Appearances",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Math"
       ]
     }
   }
