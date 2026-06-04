@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**35 solved**: 25 easy, 10 medium, 0 hard
+**36 solved**: 26 easy, 10 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -27,6 +27,7 @@ My accepted LeetCode solutions, synced automatically.
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | [java](solutions/0268-missing-number/java.java "0 ms (beats 100.0%), 45.6 MB (beats 100.0%)") | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting | 2025-09-19 |
 | 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | [java](solutions/0303-range-sum-query-immutable/java.java "8 ms (beats 83.4%), 47.6 MB (beats 31.3%)") | Array, Design, Prefix Sum | 2026-02-20 |
 | 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | [java](solutions/0338-counting-bits/java.java "6 ms (beats 14.9%), 48.8 MB (beats 10.4%)") | Dynamic Programming, Bit Manipulation | 2026-01-06 |
+| 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | [java](solutions/0344-reverse-string/java.java "0 ms (beats 100.0%), 48.5 MB (beats 10.2%)") | Two Pointers, String | 2026-06-04 |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | [java](solutions/0349-intersection-of-two-arrays/java.java "2 ms (beats 98.1%), 44.6 MB (beats 56.8%)") | Array, Hash Table, Two Pointers, Binary Search, Sorting | 2026-03-13 |
 | 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | Easy | [java](solutions/0409-longest-palindrome/java.java "6 ms (beats 50.3%), 41.7 MB (beats 99.7%)") | Hash Table, String, Greedy | 2025-09-19 |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | [java](solutions/0424-longest-repeating-character-replacement/java.java "26 ms (beats 27.1%), 47.5 MB (beats 5.8%)") | Hash Table, String, Sliding Window | 2026-02-13 |
