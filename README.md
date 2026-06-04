@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**37 solved**: 27 easy, 10 medium, 0 hard
+**38 solved**: 28 easy, 10 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -40,6 +40,7 @@ My accepted LeetCode solutions, synced automatically.
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [java](solutions/0724-find-pivot-index/java.java "1 ms (beats 99.6%), 47.6 MB (beats 8.2%)") | Array, Prefix Sum | 2026-02-20 |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [java](solutions/1004-max-consecutive-ones-iii/java.java "3 ms (beats 98.2%), 52 MB (beats 97.0%)") | Array, Binary Search, Sliding Window, Prefix Sum | 2026-02-21 |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [java](solutions/1480-running-sum-of-1d-array/java.java "0 ms (beats 100.0%), 44.2 MB (beats 18.3%)") | Array, Prefix Sum | 2026-02-20 |
+| 1752 | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | Easy | [java](solutions/1752-check-if-array-is-sorted-and-rotated/java.java "0 ms (beats 100.0%), 43.2 MB (beats 11.3%)") | Array | 2026-06-04 |
 | 3818 | [Minimum Prefix Removal to Make Array Strictly Increasing](https://leetcode.com/problems/minimum-prefix-removal-to-make-array-strictly-increasing/) | Medium | [java](solutions/3818-minimum-prefix-removal-to-make-array-strictly-increasing/java.java "1 ms (beats 99.1%), 120.1 MB (beats 30.8%)") | Array | 2026-01-26 |
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | [java](solutions/3894-traffic-signal-color/java.java "2 ms (beats 14.5%), 43.8 MB (beats 8.8%)") | Math, String, Simulation | 2026-04-11 |
 | 3895 | [Count Digit Appearances](https://leetcode.com/problems/count-digit-appearances/) | Medium | [java](solutions/3895-count-digit-appearances/java.java "4 ms (beats 99.8%), 47.1 MB (beats 9.7%)") | Array, Math | 2026-04-11 |

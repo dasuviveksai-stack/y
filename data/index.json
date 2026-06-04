@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2022501507,
+  "last_submission_id": 2022541658,
   "problems": {
     "single-number": {
       "solutions": {
@@ -740,6 +740,24 @@
         "Dynamic Programming",
         "Recursion",
         "Memoization"
+      ]
+    },
+    "check-if-array-is-sorted-and-rotated": {
+      "solutions": {
+        "java": {
+          "path": "solutions/1752-check-if-array-is-sorted-and-rotated/java.java",
+          "submission_id": 2022541658,
+          "timestamp": 1780594124,
+          "date": "2026-06-04",
+          "runtime": "0 ms (beats 100.0%)",
+          "memory": "43.2 MB (beats 11.3%)"
+        }
+      },
+      "number": "1752",
+      "title": "Check if Array Is Sorted and Rotated",
+      "difficulty": "Easy",
+      "tags": [
+        "Array"
       ]
     }
   }
