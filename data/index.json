@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2022541658,
+  "last_submission_id": 2022592690,
   "problems": {
     "single-number": {
       "solutions": {
@@ -758,6 +758,25 @@
       "difficulty": "Easy",
       "tags": [
         "Array"
+      ]
+    },
+    "move-zeroes": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0283-move-zeroes/java.java",
+          "submission_id": 2022592690,
+          "timestamp": 1780597000,
+          "date": "2026-06-04",
+          "runtime": "44 ms (beats 5.3%)",
+          "memory": "47.6 MB (beats 34.4%)"
+        }
+      },
+      "number": "283",
+      "title": "Move Zeroes",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Two Pointers"
       ]
     }
   }
