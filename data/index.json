@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2022476752,
+  "last_submission_id": 2022501507,
   "problems": {
     "single-number": {
       "solutions": {
@@ -719,6 +719,27 @@
       "tags": [
         "Two Pointers",
         "String"
+      ]
+    },
+    "fibonacci-number": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0509-fibonacci-number/java.java",
+          "submission_id": 2022501507,
+          "timestamp": 1780591823,
+          "date": "2026-06-04",
+          "runtime": "0 ms (beats 100.0%)",
+          "memory": "42 MB (beats 22.0%)"
+        }
+      },
+      "number": "509",
+      "title": "Fibonacci Number",
+      "difficulty": "Easy",
+      "tags": [
+        "Math",
+        "Dynamic Programming",
+        "Recursion",
+        "Memoization"
       ]
     }
   }
