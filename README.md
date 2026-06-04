@@ -7,7 +7,7 @@ My accepted LeetCode solutions, synced automatically.
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [java](solutions/0001-two-sum/java.java "44 ms (beats 32.1%), 44.9 MB (beats 100.0%)") | Array, Hash Table | 2025-08-25 |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [java](solutions/0001-two-sum/java.java "44 ms (beats 32.1%), 44.9 MB (beats 100.0%)"), [python3](solutions/0001-two-sum/python3.py "1720 ms (beats 25.9%), 19.7 MB (beats 76.7%)") | Array, Hash Table | 2026-06-04 |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [java](solutions/0003-longest-substring-without-repeating-characters/java.java "6 ms (beats 97.9%), 46.4 MB (beats 99.9%)") | Hash Table, String, Sliding Window | 2026-02-13 |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [java](solutions/0009-palindrome-number/java.java "27 ms (beats 5.3%), 44.1 MB (beats 100.0%)") | Math | 2025-09-19 |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | [java](solutions/0013-roman-to-integer/java.java "62 ms (beats 5.3%), 47.2 MB (beats 5.0%)") | Hash Table, Math, String | 2026-01-22 |

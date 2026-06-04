@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2022075395,
+  "last_submission_id": 2022476752,
   "problems": {
     "single-number": {
       "solutions": {
@@ -48,6 +48,14 @@
           "date": "2025-08-25",
           "runtime": "44 ms (beats 32.1%)",
           "memory": "44.9 MB (beats 100.0%)"
+        },
+        "python3": {
+          "path": "solutions/0001-two-sum/python3.py",
+          "submission_id": 2022476752,
+          "timestamp": 1780590355,
+          "date": "2026-06-04",
+          "runtime": "1720 ms (beats 25.9%)",
+          "memory": "19.7 MB (beats 76.7%)"
         }
       },
       "number": "1",
