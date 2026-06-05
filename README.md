@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**39 solved**: 29 easy, 10 medium, 0 hard
+**40 solved**: 30 easy, 10 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -33,6 +33,7 @@ My accepted LeetCode solutions, synced automatically.
 | 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | Easy | [java](solutions/0409-longest-palindrome/java.java "6 ms (beats 50.3%), 41.7 MB (beats 99.7%)") | Hash Table, String, Greedy | 2025-09-19 |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | [java](solutions/0424-longest-repeating-character-replacement/java.java "26 ms (beats 27.1%), 47.5 MB (beats 5.8%)") | Hash Table, String, Sliding Window | 2026-02-13 |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | [java](solutions/0448-find-all-numbers-disappeared-in-an-array/java.java "3 ms (beats 99.9%), 70.5 MB (beats 34.5%)") | Array, Hash Table | 2026-03-13 |
+| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | [java](solutions/0485-max-consecutive-ones/java.java "3 ms (beats 61.2%), 52.4 MB (beats 22.1%)") | Array | 2026-06-05 |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | [java](solutions/0509-fibonacci-number/java.java "0 ms (beats 100.0%), 42 MB (beats 22.0%)") | Math, Dynamic Programming, Recursion, Memoization | 2026-06-04 |
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | [java](solutions/0560-subarray-sum-equals-k/java.java "1125 ms (beats 21.7%), 49.5 MB (beats 8.2%)") | Array, Hash Table, Prefix Sum | 2026-02-20 |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [java](solutions/0643-maximum-average-subarray-i/java.java "6 ms (beats 14.6%), 69.8 MB (beats 8.2%)") | Array, Sliding Window | 2026-02-13 |

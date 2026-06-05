@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2022592690,
+  "last_submission_id": 2023052192,
   "problems": {
     "single-number": {
       "solutions": {
@@ -777,6 +777,24 @@
       "tags": [
         "Array",
         "Two Pointers"
+      ]
+    },
+    "max-consecutive-ones": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0485-max-consecutive-ones/java.java",
+          "submission_id": 2023052192,
+          "timestamp": 1780646307,
+          "date": "2026-06-05",
+          "runtime": "3 ms (beats 61.2%)",
+          "memory": "52.4 MB (beats 22.1%)"
+        }
+      },
+      "number": "485",
+      "title": "Max Consecutive Ones",
+      "difficulty": "Easy",
+      "tags": [
+        "Array"
       ]
     }
   }
