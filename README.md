@@ -3,12 +3,13 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**40 solved**: 30 easy, 10 medium, 0 hard
+**41 solved**: 30 easy, 11 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [java](solutions/0001-two-sum/java.java "44 ms (beats 32.1%), 44.9 MB (beats 100.0%)"), [python3](solutions/0001-two-sum/python3.py "1720 ms (beats 25.9%), 19.7 MB (beats 76.7%)") | Array, Hash Table | 2026-06-04 |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [java](solutions/0003-longest-substring-without-repeating-characters/java.java "6 ms (beats 97.9%), 46.4 MB (beats 99.9%)") | Hash Table, String, Sliding Window | 2026-02-13 |
+| 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | [java](solutions/0007-reverse-integer/java.java "1 ms (beats 100.0%), 42.4 MB (beats 26.8%)") | Math | 2026-06-11 |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [java](solutions/0009-palindrome-number/java.java "27 ms (beats 5.3%), 44.1 MB (beats 100.0%)") | Math | 2025-09-19 |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | [java](solutions/0013-roman-to-integer/java.java "62 ms (beats 5.3%), 47.2 MB (beats 5.0%)") | Hash Table, Math, String | 2026-01-22 |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | [java](solutions/0014-longest-common-prefix/java.java "4 ms (beats 13.1%), 43.6 MB (beats 7.1%)") | Array, String, Trie | 2026-01-22 |

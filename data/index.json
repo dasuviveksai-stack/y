@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2023052192,
+  "last_submission_id": 2029001686,
   "problems": {
     "single-number": {
       "solutions": {
@@ -795,6 +795,24 @@
       "difficulty": "Easy",
       "tags": [
         "Array"
+      ]
+    },
+    "reverse-integer": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0007-reverse-integer/java.java",
+          "submission_id": 2029001686,
+          "timestamp": 1781117285,
+          "date": "2026-06-11",
+          "runtime": "1 ms (beats 100.0%)",
+          "memory": "42.4 MB (beats 26.8%)"
+        }
+      },
+      "number": "7",
+      "title": "Reverse Integer",
+      "difficulty": "Medium",
+      "tags": [
+        "Math"
       ]
     }
   }
