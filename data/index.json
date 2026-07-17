@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2029001686,
+  "last_submission_id": 2070666939,
   "problems": {
     "single-number": {
       "solutions": {
@@ -813,6 +813,28 @@
       "difficulty": "Medium",
       "tags": [
         "Math"
+      ]
+    },
+    "sort-colors": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0075-sort-colors/java.java",
+          "submission_id": 2070666939,
+          "timestamp": 1784266075,
+          "date": "2026-07-17",
+          "runtime": "0 ms (beats 100.0%)",
+          "memory": "43.7 MB (beats 6.8%)"
+        }
+      },
+      "number": "75",
+      "title": "Sort Colors",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting",
+        "Quicksort",
+        "Bubble Sort"
       ]
     }
   }

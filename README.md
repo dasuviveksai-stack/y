@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**41 solved**: 30 easy, 11 medium, 0 hard
+**42 solved**: 30 easy, 12 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -20,6 +20,7 @@ My accepted LeetCode solutions, synced automatically.
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [java](solutions/0035-search-insert-position/java.java "0 ms (beats 100.0%), 43 MB (beats 100.0%)") | Array, Binary Search | 2025-09-19 |
 | 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | [java](solutions/0058-length-of-last-word/java.java "1 ms (beats 26.7%), 43.3 MB (beats 5.5%)") | String | 2026-02-04 |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | [java](solutions/0066-plus-one/java.java "0 ms (beats 100.0%), 42.5 MB (beats 97.4%)") | Array, Math | 2025-09-20 |
+| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | [java](solutions/0075-sort-colors/java.java "0 ms (beats 100.0%), 43.7 MB (beats 6.8%)") | Array, Two Pointers, Sorting, Quicksort, Bubble Sort | 2026-07-17 |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | [java](solutions/0125-valid-palindrome/java.java "136 ms (beats 5.2%), 53.4 MB (beats 5.4%)") | Two Pointers, String | 2026-01-23 |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [java](solutions/0136-single-number/java.java "1 ms (beats 99.9%), 47 MB (beats 10.8%)") | Array, Bit Manipulation | 2026-01-06 |
 | 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | [java](solutions/0191-number-of-1-bits/java.java "0 ms (beats 100.0%), 41.2 MB (beats 99.6%)") | Divide and Conquer, Bit Manipulation | 2025-08-25 |
