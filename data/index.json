@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2070666939,
+  "last_submission_id": 2116978846,
   "problems": {
     "single-number": {
       "solutions": {
@@ -835,6 +835,26 @@
         "Sorting",
         "Quicksort",
         "Bubble Sort"
+      ]
+    },
+    "container-with-most-water": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0011-container-with-most-water/java.java",
+          "submission_id": 2116978846,
+          "timestamp": 1787464675,
+          "date": "2026-08-23",
+          "runtime": "5 ms (beats 83.8%)",
+          "memory": "77.5 MB (beats 9.0%)"
+        }
+      },
+      "number": "11",
+      "title": "Container With Most Water",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Greedy"
       ]
     }
   }
