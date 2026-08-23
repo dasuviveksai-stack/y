@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2117078850,
+  "last_submission_id": 2117358357,
   "problems": {
     "single-number": {
       "solutions": {
@@ -915,6 +915,25 @@
         "String",
         "Stack",
         "Bracket Sequences"
+      ]
+    },
+    "min-stack": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0155-min-stack/java.java",
+          "submission_id": 2117358357,
+          "timestamp": 1787490297,
+          "date": "2026-08-23",
+          "runtime": "37 ms (beats 16.8%)",
+          "memory": "99.4 MB (beats 77.0%)"
+        }
+      },
+      "number": "155",
+      "title": "Min Stack",
+      "difficulty": "Medium",
+      "tags": [
+        "Stack",
+        "Design"
       ]
     }
   }
