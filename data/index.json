@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2117015427,
+  "last_submission_id": 2117047757,
   "problems": {
     "single-number": {
       "solutions": {
@@ -875,6 +875,26 @@
         "Array",
         "Two Pointers",
         "Sorting"
+      ]
+    },
+    "rotate-array": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0189-rotate-array/java.java",
+          "submission_id": 2117047757,
+          "timestamp": 1787468841,
+          "date": "2026-08-23",
+          "runtime": "4 ms (beats 99.3%)",
+          "memory": "268.8 MB (beats 30.8%)"
+        }
+      },
+      "number": "189",
+      "title": "Rotate Array",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Math",
+        "Two Pointers"
       ]
     }
   }
