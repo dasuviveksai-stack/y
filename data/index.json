@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2116978846,
+  "last_submission_id": 2117015427,
   "problems": {
     "single-number": {
       "solutions": {
@@ -855,6 +855,26 @@
         "Array",
         "Two Pointers",
         "Greedy"
+      ]
+    },
+    "merge-sorted-array": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0088-merge-sorted-array/java.java",
+          "submission_id": 2117015427,
+          "timestamp": 1787466866,
+          "date": "2026-08-23",
+          "runtime": "0 ms (beats 100.0%)",
+          "memory": "43.6 MB (beats 39.2%)"
+        }
+      },
+      "number": "88",
+      "title": "Merge Sorted Array",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
       ]
     }
   }
