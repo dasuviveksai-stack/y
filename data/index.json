@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2117358357,
+  "last_submission_id": 2118723582,
   "problems": {
     "single-number": {
       "solutions": {
@@ -934,6 +934,25 @@
       "tags": [
         "Stack",
         "Design"
+      ]
+    },
+    "reverse-linked-list": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0206-reverse-linked-list/java.java",
+          "submission_id": 2118723582,
+          "timestamp": 1787590768,
+          "date": "2026-08-24",
+          "runtime": "0 ms (beats 100.0%)",
+          "memory": "44.2 MB (beats 21.3%)"
+        }
+      },
+      "number": "206",
+      "title": "Reverse Linked List",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List",
+        "Recursion"
       ]
     }
   }

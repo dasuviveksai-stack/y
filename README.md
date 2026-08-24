@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**47 solved**: 32 easy, 15 medium, 0 hard
+**48 solved**: 33 easy, 15 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -29,6 +29,7 @@ My accepted LeetCode solutions, synced automatically.
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | [java](solutions/0155-min-stack/java.java "37 ms (beats 16.8%), 99.4 MB (beats 77.0%)") | Stack, Design | 2026-08-23 |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | [java](solutions/0189-rotate-array/java.java "4 ms (beats 99.3%), 268.8 MB (beats 30.8%)") | Array, Math, Two Pointers | 2026-08-23 |
 | 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | [java](solutions/0191-number-of-1-bits/java.java "0 ms (beats 100.0%), 41.2 MB (beats 99.6%)") | Divide and Conquer, Bit Manipulation | 2025-08-25 |
+| 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | [java](solutions/0206-reverse-linked-list/java.java "0 ms (beats 100.0%), 44.2 MB (beats 21.3%)") | Linked List, Recursion | 2026-08-24 |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | [java](solutions/0209-minimum-size-subarray-sum/java.java "3 ms (beats 4.1%), 62.5 MB (beats 99.9%)") | Array, Binary Search, Sliding Window, Prefix Sum | 2026-02-13 |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [java](solutions/0217-contains-duplicate/java.java "25 ms (beats 20.7%), 76.7 MB (beats 99.9%)") | Array, Hash Table, Sorting | 2026-01-27 |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | [java](solutions/0268-missing-number/java.java "0 ms (beats 100.0%), 45.6 MB (beats 100.0%)") | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting | 2025-09-19 |
