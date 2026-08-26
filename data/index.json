@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2120425674,
+  "last_submission_id": 2120434474,
   "problems": {
     "single-number": {
       "solutions": {
@@ -972,6 +972,25 @@
       "tags": [
         "Linked List",
         "Recursion"
+      ]
+    },
+    "middle-of-the-linked-list": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0876-middle-of-the-linked-list/java.java",
+          "submission_id": 2120434474,
+          "timestamp": 1787724157,
+          "date": "2026-08-26",
+          "runtime": "0 ms (beats 100.0%)",
+          "memory": "43.2 MB (beats 5.3%)"
+        }
+      },
+      "number": "876",
+      "title": "Middle of the Linked List",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List",
+        "Two Pointers"
       ]
     }
   }

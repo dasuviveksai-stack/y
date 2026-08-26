@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**49 solved**: 34 easy, 15 medium, 0 hard
+**50 solved**: 35 easy, 15 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -49,6 +49,7 @@ My accepted LeetCode solutions, synced automatically.
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [java](solutions/0704-binary-search/java.java "1 ms (beats 1.3%), 45.9 MB (beats 99.9%)") | Array, Binary Search | 2025-09-19 |
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Medium | [java](solutions/0713-subarray-product-less-than-k/java.java "4 ms (beats 18.6%), 51.4 MB (beats 7.4%)") | Array, Binary Search, Sliding Window, Prefix Sum | 2026-02-21 |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [java](solutions/0724-find-pivot-index/java.java "1 ms (beats 99.6%), 47.6 MB (beats 8.2%)") | Array, Prefix Sum | 2026-02-20 |
+| 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | [java](solutions/0876-middle-of-the-linked-list/java.java "0 ms (beats 100.0%), 43.2 MB (beats 5.3%)") | Linked List, Two Pointers | 2026-08-26 |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [java](solutions/1004-max-consecutive-ones-iii/java.java "3 ms (beats 98.2%), 52 MB (beats 97.0%)") | Array, Binary Search, Sliding Window, Prefix Sum | 2026-02-21 |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [java](solutions/1480-running-sum-of-1d-array/java.java "0 ms (beats 100.0%), 44.2 MB (beats 18.3%)") | Array, Prefix Sum | 2026-02-20 |
 | 1752 | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | Easy | [java](solutions/1752-check-if-array-is-sorted-and-rotated/java.java "0 ms (beats 100.0%), 43.2 MB (beats 11.3%)") | Array | 2026-06-04 |
