@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**51 solved**: 36 easy, 15 medium, 0 hard
+**52 solved**: 37 easy, 15 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -34,6 +34,7 @@ My accepted LeetCode solutions, synced automatically.
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | [java](solutions/0206-reverse-linked-list/java.java "0 ms (beats 100.0%), 44.2 MB (beats 21.3%)") | Linked List, Recursion | 2026-08-24 |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | [java](solutions/0209-minimum-size-subarray-sum/java.java "3 ms (beats 4.1%), 62.5 MB (beats 99.9%)") | Array, Binary Search, Sliding Window, Prefix Sum | 2026-02-13 |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [java](solutions/0217-contains-duplicate/java.java "25 ms (beats 20.7%), 76.7 MB (beats 99.9%)") | Array, Hash Table, Sorting | 2026-01-27 |
+| 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | [java](solutions/0234-palindrome-linked-list/java.java "3 ms (beats 99.8%), 94.7 MB (beats 34.7%)") | Linked List, Two Pointers, Stack, Recursion | 2026-08-26 |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | [java](solutions/0268-missing-number/java.java "0 ms (beats 100.0%), 45.6 MB (beats 100.0%)") | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting | 2025-09-19 |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | [java](solutions/0283-move-zeroes/java.java "44 ms (beats 5.3%), 47.6 MB (beats 34.4%)") | Array, Two Pointers | 2026-06-04 |
 | 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | [java](solutions/0303-range-sum-query-immutable/java.java "8 ms (beats 83.4%), 47.6 MB (beats 31.3%)") | Array, Design, Prefix Sum | 2026-02-20 |

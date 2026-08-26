@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2120522280,
+  "last_submission_id": 2120837541,
   "problems": {
     "single-number": {
       "solutions": {
@@ -1012,6 +1012,27 @@
         "Linked List",
         "Two Pointers",
         "Floyd's Cycle Finding Algorithm"
+      ]
+    },
+    "palindrome-linked-list": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0234-palindrome-linked-list/java.java",
+          "submission_id": 2120837541,
+          "timestamp": 1787750978,
+          "date": "2026-08-26",
+          "runtime": "3 ms (beats 99.8%)",
+          "memory": "94.7 MB (beats 34.7%)"
+        }
+      },
+      "number": "234",
+      "title": "Palindrome Linked List",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List",
+        "Two Pointers",
+        "Stack",
+        "Recursion"
       ]
     }
   }
