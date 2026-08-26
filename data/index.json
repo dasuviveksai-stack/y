@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2120434474,
+  "last_submission_id": 2120522280,
   "problems": {
     "single-number": {
       "solutions": {
@@ -991,6 +991,27 @@
       "tags": [
         "Linked List",
         "Two Pointers"
+      ]
+    },
+    "linked-list-cycle": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0141-linked-list-cycle/java.java",
+          "submission_id": 2120522280,
+          "timestamp": 1787729237,
+          "date": "2026-08-26",
+          "runtime": "0 ms (beats 100.0%)",
+          "memory": "46.8 MB (beats 16.0%)"
+        }
+      },
+      "number": "141",
+      "title": "Linked List Cycle",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
       ]
     }
   }

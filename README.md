@@ -3,7 +3,7 @@
 My accepted LeetCode solutions, synced automatically.
 
 <!-- leetcode:start -->
-**50 solved**: 35 easy, 15 medium, 0 hard
+**51 solved**: 36 easy, 15 medium, 0 hard
 
 | # | Problem | Difficulty | Solutions | Topics | Last solved |
 |---|---|---|---|---|---|
@@ -26,6 +26,7 @@ My accepted LeetCode solutions, synced automatically.
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | [java](solutions/0088-merge-sorted-array/java.java "0 ms (beats 100.0%), 43.6 MB (beats 39.2%)") | Array, Two Pointers, Sorting | 2026-08-23 |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | [java](solutions/0125-valid-palindrome/java.java "136 ms (beats 5.2%), 53.4 MB (beats 5.4%)") | Two Pointers, String | 2026-01-23 |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [java](solutions/0136-single-number/java.java "1 ms (beats 99.9%), 47 MB (beats 10.8%)") | Array, Bit Manipulation | 2026-01-06 |
+| 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | [java](solutions/0141-linked-list-cycle/java.java "0 ms (beats 100.0%), 46.8 MB (beats 16.0%)") | Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm | 2026-08-26 |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | [java](solutions/0155-min-stack/java.java "37 ms (beats 16.8%), 99.4 MB (beats 77.0%)") | Stack, Design | 2026-08-23 |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | [java](solutions/0189-rotate-array/java.java "4 ms (beats 99.3%), 268.8 MB (beats 30.8%)") | Array, Math, Two Pointers | 2026-08-23 |
 | 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | [java](solutions/0191-number-of-1-bits/java.java "0 ms (beats 100.0%), 41.2 MB (beats 99.6%)") | Divide and Conquer, Bit Manipulation | 2025-08-25 |
