@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2118723582,
+  "last_submission_id": 2120425674,
   "problems": {
     "single-number": {
       "solutions": {
@@ -949,6 +949,25 @@
       },
       "number": "206",
       "title": "Reverse Linked List",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List",
+        "Recursion"
+      ]
+    },
+    "remove-linked-list-elements": {
+      "solutions": {
+        "java": {
+          "path": "solutions/0203-remove-linked-list-elements/java.java",
+          "submission_id": 2120425674,
+          "timestamp": 1787723664,
+          "date": "2026-08-26",
+          "runtime": "1 ms (beats 98.5%)",
+          "memory": "47.4 MB (beats 13.6%)"
+        }
+      },
+      "number": "203",
+      "title": "Remove Linked List Elements",
       "difficulty": "Easy",
       "tags": [
         "Linked List",
