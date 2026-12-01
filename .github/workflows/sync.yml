@@ -1,0 +1,35 @@
+name: Sync LeetCode
+
+on:
+  schedule:
+    - cron: "17 20 * * *" # every day at 20:17 UTC
+  workflow_dispatch: # adds a "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: leetcode-sync
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set commit author
+        env:
+          OWNER: ${{ github.repository_owner }}
+          OWNER_ID: ${{ github.repository_owner_id }}
+        run: |
+          # GitHub's noreply address credits your profile and keeps your email private.
+          git config user.name "$OWNER"
+          git config user.email "$OWNER_ID+$OWNER@users.noreply.github.com"
+
+      - name: Sync
+        env:
+          LEETCODE_SESSION: ${{ secrets.LEETCODE_SESSION }}
+          LEETCODE_CSRF_TOKEN: ${{ secrets.LEETCODE_CSRF_TOKEN }}
+          # Optional repository variable, for example America/New_York
+          TZ: ${{ vars.TIMEZONE || 'UTC' }}
+        run: python3 sync.py --push

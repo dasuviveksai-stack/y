@@ -1,0 +1,133 @@
+# LeetCode Solutions
+
+My accepted LeetCode solutions, synced automatically.
+
+<!-- leetcode:start -->
+_Nothing synced yet._
+<!-- leetcode:end -->
+
+## How it works
+
+`sync.py` asks LeetCode for new accepted submissions, saves the code under
+`solutions/`, and updates the table above. A GitHub Actions workflow runs it
+once a day.
+
+- Each solve is one commit, with its author date set to when you submitted it.
+  Your existing LeetCode history is imported on the first run.
+- If you submit the same problem several times in one day in the same language,
+  only the last accepted version is synced. Solving it again on another day adds
+  a new commit that updates the file.
+- Problem statements are not copied, because they belong to LeetCode. The table
+  links to them instead.
+- `data/index.json` records what has been synced. Don't edit it, or the part of
+  this README between the `leetcode:start` and `leetcode:end` markers.
+
+It needs Python 3.9+ and Git, with no packages to install. It runs on macOS and
+Linux.
+
+## Easy setup
+
+In your own terminal, go to this folder and run:
+
+```sh
+python3 easy_setup.py
+```
+
+It creates the GitHub repository, checks your LeetCode cookies, saves them as
+GitHub secrets, sets your timezone and starts the first sync. You need the
+[GitHub CLI](https://cli.github.com), signed in (`gh auth login`).
+
+**When your cookies expire, run the same command again.**
+
+## Manual setup
+
+You can skip this if you used the easy setup. Run these commands in this folder, in your own terminal. You also need the
+[GitHub CLI](https://cli.github.com), signed in (`gh auth login`).
+
+### 1. Create the repository
+
+Check that `gh auth status` shows the GitHub account you want to use. The email
+below is GitHub's private noreply address, which links commits to your profile.
+
+```sh
+git init -b main
+git config user.name "$(gh api user --jq .login)"
+git config user.email "$(gh api user --jq '"\(.id)+\(.login)@users.noreply.github.com"')"
+gh auth refresh -h github.com -s workflow   # allows pushing the workflow file
+gh auth setup-git
+git add .
+git commit -m "Add LeetCode sync"
+gh repo create leetcode-solutions --private --source=. --push
+```
+
+Use `--public` instead of `--private` if you want everyone to see your solutions.
+With a private repository, turn on **Private contributions** in your profile's
+contribution settings to show the activity on your graph.
+
+### 2. Copy your LeetCode cookies
+
+1. Sign in to [leetcode.com](https://leetcode.com).
+2. Open your browser's developer tools and find the cookies for
+   `https://leetcode.com`. In Chrome: **Application > Cookies**. In Firefox:
+   **Storage > Cookies**.
+3. You need the values of `LEETCODE_SESSION` and `csrftoken`.
+
+**Treat these like a password.** Anyone who has them can use your LeetCode
+account. Never commit them or paste them into a chat.
+
+### 3. Save them as GitHub secrets
+
+Each command asks for a value. Paste the `LEETCODE_SESSION` cookie into the
+first and the `csrftoken` cookie into the second:
+
+```sh
+gh secret set LEETCODE_SESSION
+gh secret set LEETCODE_CSRF_TOKEN
+```
+
+Optional: set your timezone before the first sync, so solves land on the right
+day (the default is UTC):
+
+```sh
+gh variable set TIMEZONE --body "America/New_York"
+```
+
+### 4. Run the first sync
+
+```sh
+gh workflow run sync.yml
+gh run list --workflow=sync.yml
+```
+
+You can also use **Actions > Sync LeetCode > Run workflow** on GitHub. The first
+run makes a few requests per solve, about one a second, so a long history can
+take a while. After that it runs daily.
+
+## Run it on your computer
+
+```sh
+cp .env.example .env         # then add your two cookie values
+git pull                     # get anything the workflow has already synced
+python3 sync.py --dry-run    # preview without changing anything
+python3 sync.py --push       # sync, commit and push
+```
+
+## Troubleshooting
+
+| Problem | What to do |
+|---|---|
+| `Not signed in to LeetCode` | Your cookies have expired, which happens from time to time. Run `python3 easy_setup.py` again, and update `.env` if you use it. |
+| `LeetCode refused the request (HTTP 403)` | Refresh your cookies. If only GitHub Actions fails, LeetCode is probably blocking GitHub's servers, so run the sync on your computer. |
+| `has uncommitted changes` | Run `git status`, then commit or discard those changes. This can happen if a sync is interrupted. |
+| `git push failed` | Locally, run `git pull --rebase`, then `git push`. In GitHub Actions, just run the workflow again. |
+| Commits are missing from your graph | They must be on the default branch with an email linked to your GitHub account. The graph can take up to 24 hours to update. |
+| Daily syncs stopped | GitHub can disable scheduled workflows in public repositories after 60 days without activity. Re-enable the workflow in the **Actions** tab. |
+
+LeetCode has no official public API. This project uses the same GraphQL endpoint
+as its website, so a change on their side could break the sync.
+
+## Tests
+
+```sh
+python3 -m unittest -v
+```
